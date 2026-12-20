@@ -1,2 +1,3 @@
 requirements.txt
 .venv/bank_churn.db
+bank_churn.db
